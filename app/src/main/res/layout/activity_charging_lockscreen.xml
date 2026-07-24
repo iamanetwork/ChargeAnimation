@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050714"
+    android:clickable="true"
+    android:focusable="true">
+
+    <!-- Custom Java Canvas Animation View -->
+    <com.satya.charger.animation.chargeanimation.ChargingAnimationView
+        android:id="@+id/chargingCustomView"
+        android:layout_width="320dp"
+        android:layout_height="320dp"
+        android:layout_centerInParent="true" />
+
+    <!-- Center Battery Info Overlay -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvBatteryPercent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="85%"
+            android:textColor="#FFFFFF"
+            android:textSize="56sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvChargingStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:letterSpacing="0.15"
+            android:text="WARP CHARGE 65W"
+            android:textColor="#00F2FE"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Bottom Tap to Unlock Hint -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginBottom="48dp"
+        android:text="Tap anywhere to unlock"
+        android:textColor="#64748B"
+        android:textSize="12sp" />
+
+</RelativeLayout>

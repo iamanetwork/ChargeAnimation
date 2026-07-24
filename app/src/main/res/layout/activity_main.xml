@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#050714"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- App Title & Icon Header -->
+    <ImageView
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:src="@drawable/ic_charging" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Charging Animation Studio"
+        android:textColor="#FFFFFF"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Pure Java Android Studio Project"
+        android:textColor="#00F2FE"
+        android:textSize="12sp" />
+
+    <!-- Permission Status Indicator -->
+    <TextView
+        android:id="@+id/tvPermissionStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Checking System Alert Permission..."
+        android:textColor="#94A3B8"
+        android:textSize="13sp" />
+
+    <!-- Grant Permission Button -->
+    <Button
+        android:id="@+id/btnGrantPermission"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="#00F2FE"
+        android:text="Grant Overlay Permission"
+        android:textColor="#050714"
+        android:textStyle="bold" />
+
+    <!-- Launch Lockscreen Activity Directly -->
+    <Button
+        android:id="@+id/btnTestLockscreenActivity"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#1E293B"
+        android:text="Test Lock Screen Activity"
+        android:textColor="#FFFFFF" />
+
+    <!-- Toggle Foreground Overlay Service -->
+    <Button
+        android:id="@+id/btnToggleOverlayService"
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="12dp"
+        android:backgroundTint="#0F172A"
+        android:text="Start Charging Overlay Service"
+        android:textColor="#00F2FE" />
+
+</LinearLayout>
