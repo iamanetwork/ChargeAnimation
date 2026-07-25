@@ -28,10 +28,8 @@ public class ChargingLockscreenActivity extends AppCompatActivity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
 
-        // Apply Window flags to draw on top of Lock Screen Keyguard
         setupLockscreenFlags();
 
-        // Load res/layout/activity_charging_lockscreen.xml
         setContentView(R.layout.activity_charging_lockscreen);
 
         animationCustomView = findViewById(R.id.chargingCustomView);
